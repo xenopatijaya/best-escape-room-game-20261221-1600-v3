@@ -1,0 +1,12 @@
+{
+  "license": "MIT",
+  "name": "best-escape-room-game-20261221-1600-v3",
+  "private": true,
+  "scripts": {
+    "build": "node main.ts",
+    "start": "node serve.ts",
+    "test": "node tests/logic.test.mjs && node tests/bot.mjs && node tests/playtest.mjs"
+  },
+  "type": "module",
+  "version": "3.0.0"
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☾</text></svg>">
+<title>LUMENLOCK — The Locked Observatory</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e1e; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="LUMENLOCK escape room: one observatory room, three chained locks (LOCK 1 to LOCK 2 to LOCK 3, each chain falls as its lock opens), 21 hotspots, 17 clues with close-ups, 7 tools you can combine (crank plus prism makes the orrery assembly), a power reroute panel feeding two of telescope, lamps and orrery, 10 achievements, 3 endings, autosave with continue, a best-escape time, and Miso the cat. Wrong codes raise dawn pressure and dim the room; the candle, lantern, fern, or a fresh clue calms it. Click hotspots, combine tools, reroute power, crack the keypad, align the orrery rings, escape before dawn."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
